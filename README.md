@@ -300,23 +300,6 @@ python aws-chat-rag.py "Explain machine learning"
    - Ensure all dependencies are installed: `pip install boto3 python-dotenv pinecone sentence-transformers pymilvus`
    - Activate the virtual environment
 
-### Debug Mode
-
-Add debug prints to see what's happening:
-
-```python
-print(f"Response: {response}")
-print(f"Tool calls: {response.get('tool_calls', [])}")
-```
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests if applicable
-5. Submit a pull request
-
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
